@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Festiva - Festival Cultural</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#" class="logo"><i class="fas fa-music"></i>Festiva</a>
+                <ul class="nav-links">
+                    <li><a href="#about">Sobre</a></li>
+                    <li><a href="#attractions">Atrações</a></li>
+                    <li><a href="#schedule">Programação</a></li>
+                    <li><a href="#tickets">Ingressos</a></li>
+                    <li><a href="#slocation">Localização</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="date-badge">15 a 18 de Novembro de 2023</div>
+            <h1>Woodktoberfest</h1>
+            <p>Uma celebração de música, arte, gastronomia e cultura em um evento inesquecível</p>
+            <a href="#tickets" class="btn">Garanta seu Ingresso</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>Sobre o Festival</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Um evento para todos os sentidos</h3>
+                    <p>O Festival Cultural Festiva chega à sua 5ª edição reunindo os mais diversificados talentos da cena artística nacional e internacional. Durante quatro dias, o parque da cidade se transforma em um palco de experiências sensoriais, com música, artes visuais, performances, gastronomia e muito mais.</p>
+                    <p>Nossa missão é promover acessibilidade cultural e oferecer um espaço de expressão para artistas consagrados e emergentes, criando uma atmosfera de celebração e descoberta.</p>
+                </div>
+                <div class="about-highlights">
+                    <div class="highlight-card">
+                        <i class="fas fa-music"></i>
+                        <h4>3 Palcos</h4>
+                        <p>Shows simultâneos</p>
+                    </div>
+                    <div class="highlight-card">
+                        <i class="fas fa-utensils"></i>
+                        <h4>30 Food Trucks</h4>
+                        <p>Gastronomia diversificada</p>
+                    </div>
+                    <div class="highlight-card">
+                        <i class="fas fa-paint-brush"></i>
+                        <h4>50 Artistas</h4>
+                        <p>Artes visuais e performances</p>
+                    </div>
+                    <div class="highlight-card">
+                        <i class="fas fa-users"></i>
+                        <h4>+80.000 Pessoas</h4>
+                        <p>Expectativa de público</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="attractions" class="attractions">
+        <div class="container">
+            <div class="section-title">
+                <h2>Principais Atrações</h2>
+            </div>
+            <div class="carousel">
+                <div class="carousel-container">
+                    <div class="carousel-item">
+                        <img src="https://images.unsplash.com/photo-1501281667305-0d4ebd5b3c36?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Show de Rock" class="carousel-img">
+                        <div class="carousel-overlay">
+                            <h3>Bandas Nacionais</h3>
+                            <p>As principais bandas do cenário rock nacional se apresentam no palco Sunset.</p>
+                            <div class="date-badge">16 de Novembro, 21h</div>
+                        </div>
+                    </div>
+                    
+                    <div class="carousel-item">
+                        <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="DJ Internacional" class="carousel-img">
+                        <div class="carousel-overlay">
+                            <h3>DJs Internacionais</h3>
+                            <p>Os melhores DJs do mundo na electronice stage com show de luzes e efeitos especiais.</p>
+                            <div class="date-badge">17 de Novembro, 23h</div>
+                        </div>
+                    </div>
+                    
+                    <div class="carousel-item">
+                        <img src="https://images.unsplash.com/photo-1547036967-23d11aacaee0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Artes Cênicas" class="carousel-img">
+                        <div class="carousel-overlay">
+                            <h3>Artes Cênicas</h3>
+                            <p>Performances teatrais e de dança em espaços especialmente preparados.</p>
+                            <div class="date-badge">15 a 18 de Novembro</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-nav">
+                    <div class="carousel-btn prev"><i class="fas fa-chevron-left"></i></div>
+                    <div class="carousel-btn next"><i class="fas fa-chevron-right"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="schedule" class="schedule">
+        <div class="container">
+            <div class="section-title">
+                <h2>Programação</h2>
+            </div>
+            <div class="schedule-tabs">
+                <button class="tab-btn active" data-day="day1">Dia 1 (15/11)</button>
+                <button class="tab-btn" data-day="day2">Dia 2 (16/11)</button>
+                <button class="tab-btn" data-day="day3">Dia 3 (17/11)</button>
+                <button class="tab-btn" data-day="day4">Dia 4 (18/11)</button>
+            </div>
+            
+            <div class="tab-content active" id="day1">
+                <div class="schedule-item">
+                    <div class="schedule-time">18:00</div>
+                    <div class="schedule-info">
+                        <h3>Abertura do Festival</h3>
+                        <p>Cerimônia de abertura com Stefany Neves</p>
+                    </div>
+                </div>
+                <div class="schedule-item">
+                    <div class="schedule-time">19:30</div>
+                    <div class="schedule-info">
+                        <h3>Banda Local</h3>
+                        <p>Palco Sunrise - 1° show com a banda Drowning Pool</p>
+                    </div>
+                </div>
+                <div class="schedule-item">
+                    <div class="schedule-time">21:00</div>
+                    <div class="schedule-info">
+                        <h3>Artista Convidado</h3>
+                        <p>Palco Principal - Show com cantor nacional surpresa</p>
+                    </div>
+                </div>
+            </div>
+<div class="tab-content" id="day2">
+                <div class="schedule-item">
+                    <div class="schedule-time">16:00</div>
+                    <div class="schedule-info">
+                        <h3>Oficina de Arte</h3>
+                        <p>Espaço Cultural - Teatro "Hermanoteu na terra de godah"</p>
+                    </div>
+                </div>
+                <div class="schedule-item">
+                    <div class="schedule-time">19:00</div>
+                    <div class="schedule-info">
+                        <h3>Show de Rock</h3>
+                        <p>Palco Sunset - Banda brasileira Drenna</p>
+                    </div>
+                </div>
+                <div class="schedule-item">
+                    <div class="schedule-time">22:00</div>
+                    <div class="schedule-info">
+                        <h3>Headliner Internacional</h3>
+                        <p>Palco Principal - Black Sabath</p>
+                    </div>
+                </div>
+            </div> 
+<div class="tab-content" id="day3">
+                <div class="schedule-item">
+                    <div class="schedule-time">17:30</div>
+                    <div class="schedule-info">
+                        <h3>Oficina de Arte</h3>
+                        <p>Espaço Cultural - Oficina de cerveja artesanal aberta ao público!</p>
+                    </div>
+                </div>
+                <div class="schedule-item">
+                    <div class="schedule-time">20:00</div>
+                    <div class="schedule-info">
+                        <h3>Oficina gastronomica</h3>
+                        <p>Espaço Cultural - Degustação de Queijos</p>
+                    </div>
+                </div>
+                <div class="schedule-item">
+                    <div class="schedule-time">23:30</div>
+                    <div class="schedule-info">
+                        <h3>Headliner Internacional</h3>
+                        <p>Palco Principal - Show com a banda Led Zappelin</p>
+                    </div>
+                </div>
+            </div>
+<div class="tab-content" id="day4">
+                <div class="schedule-item">
+                    <div class="schedule-time">00:30</div>
+                    <div class="schedule-info">
+                        <h3>Show de Rock</h3>
+                        <p>Palco Sunny - Show da banda Supercombo</p>
+                    </div>
+                </div>
+                <div class="schedule-item">
+                    <div class="schedule-time">01:30</div>
+                    <div class="schedule-info">
+                        <h3>Show de Rock</h3>
+                        <p>Palco Sunset - Show da banda Pierce The Veil</p>
+                    </div>
+                </div>
+                <div class="schedule-item">
+                    <div class="schedule-time">02:30</div>
+                    <div class="schedule-info">
+                        <h3>Headliner Internacional</h3>
+                        <p>Palco Principal - Show de encerramento com a banda Marilyn Manson And The Spooky Kidies</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="tickets" class="tickets">
+        <div class="container">
+            <div class="section-title">
+                <h2>Ingressos</h2>
+            </div>
+            <div class="ticket-cards">
+                <div class="ticket-card">
+                    <div class="ticket-header">
+                        <h3>Passe Diário</h3>
+                        <div class="ticket-price">R$ 120</div>
+                        <p>Acesso para 1 dia</p>
+                    </div>
+                    <div class="ticket-body">
+                        <ul class="ticket-features">
+                            <li><i class="fas fa-check"></i> Acesso a alguns os palcos</li>
+                            <li><i class="fas fa-times"></i> Área de alimentação</li>
+                            <li><i class="fas fa-check"></i> Banheiros químicos</li>
+                            <li><i class="fas fa-times"></i> Área VIP</li>
+                            <li><i class="fas fa-check"></i> Estacionamento</li>
+                        </ul>
+                        <a href="#" class="ticket-btn">Comprar Agora</a>
+                    </div>
+                </div>
+                
+                <div class="ticket-card">
+                    <div class="ticket-header">
+                        <h3>Passe Completo</h3>
+                        <div class="ticket-price">R$ 380</div>
+                        <p>Acesso para 4 dias</p>
+                    </div>
+                    <div class="ticket-body">
+                        <ul class="ticket-features">
+                            <li><i class="fas fa-check"></i> Acesso a todos os palcos</li>
+                            <li><i class="fas fa-check"></i> Área de alimentação</li>
+                            <li><i class="fas fa-check"></i> Banheiros quimicos</li>
+                            <li><i class="fas fa-check"></i> Área VIP</li>
+                            <li><i class="fas fa-times"></i> Estacionamento VIP</li>
+                        </ul>
+                        <a href="#" class="ticket-btn">Comprar Agora</a>
+                    </div>
+                </div>
+                
+                <div class="ticket-card">
+                    <div class="ticket-header">
+                        <h3>Passe Premium</h3>
+                        <div class="ticket-price">R$ 600</div>
+                        <p>Acesso para 4 dias</p>
+                    </div>
+                    <div class="ticket-body">
+                        <ul class="ticket-features">
+                            <li><i class="fas fa-check"></i> Acesso a todos os palcos <br> e os bastidores</li>
+                            <li><i class="fas fa-check"></i> Área de alimentação premium</li>
+                            <li><i class="fas fa-check"></i> Banheiros exclusivos</li>
+                            <li><i class="fas fa-check"></i> Área VIP com open bar</li>
+                            <li><i class="fas fa-check"></i> Estacionamento VIP</li>
+                        </ul>
+                        <a href="#" class="ticket-btn">Comprar Agora</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="location" class="location">
+        <div class="container">
+            <div class="section-title">
+                <h2>Localização</h2>
+            </div>
+            <div class="location-content">
+                <div class="location-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3451.6896060213944!2d-51.219879323672814!3d-30.10307467489409!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x951982f72c390df7%3A0x892357e2660a1d03!2sPobres%20Servos%20da%20Divina%20Provid%C3%AAncia!5e0!3m2!1spt-PT!2sbr!4v1757335115153!5m2!1spt-PT!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>                </div>
+                <div class="location-info">
+                    <h3>Parque da Cidade</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Av. Professor Hermógenes de Freitas Leitão Filho, 2 - São Paulo, SP</p>
+                    <p><i class="fas fa-subway"></i> Estação São Paulo-Morumbi (Linha 4 - Amarela)</p>
+                    <p><i class="fas fa-bus"></i> Linhas: 601C, 675X, 677A, 757C</p>
+                    <p><i class="fas fa-car"></i> Estacionamento disponível (vagas limitadas)</p>
+                    <p><i class="fas fa-info-circle"></i> O evento ocorrerá mesmo em caso de chuva. Traga roupas adequadas!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Festiva</h3>
+                    <p>O maior festival cultural da América Latina, celebrando a diversidade e a criatividade.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Links Rápidos</h3>
+                    <ul>
+                        <li><a href="#about">Sobre</a></li>
+                        <li><a href="#attractions">Atrações</a></li>
+                        <li><a href="#schedule">Programação</a></li>
+                        <li><a href="#tickets">Ingressos</a></li>
+                        <li><a href="#location">Localização</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contato</h3>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> contato@festiva.com</li>
+                        <li><i class="fas fa-phone"></i> (11) 3000-0000</li>
+                        <li><i class="fas fa-map-marker-alt"></i> São Paulo, Brasil</li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Inscreva-se para receber novidades sobre o festival:</p>
+                    <form>
+                        <input type="email" placeholder="Seu e-mail" style="padding: 10px; width: 100%; margin: 10px 0; border-radius: 5px; border: none;">
+                        <button type="submit" class="btn" style="padding: 10px; width: 100%;">Inscrever</button>
+                    </form>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>© 2023 Festiva - Festival Cultural. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Script para o carrossel de atrações
+        document.addEventListener('DOMContentLoaded', function() {
+            const carousel = document.querySelector('.carousel-container');
+            const items = document.querySelectorAll('.carousel-item');
+            const prevBtn = document.querySelector('.carousel-btn.prev');
+            const nextBtn = document.querySelector('.carousel-btn.next');
+            let currentIndex = 0;
+            
+            function updateCarousel() {
+                carousel.style.transform = `translateX(-${currentIndex * 100}%)`;
+            }
+            
+            nextBtn.addEventListener('click', function() {
+                currentIndex = (currentIndex + 1) % items.length;
+                updateCarousel();
+            });
+            
+            prevBtn.addEventListener('click', function() {
+                currentIndex = (currentIndex - 1 + items.length) % items.length;
+                updateCarousel();
+            });
+            
+            // Auto-advance the carousel every 5 seconds
+            setInterval(function() {
+                currentIndex = (currentIndex + 1) % items.length;
+                updateCarousel();
+            }, 5000);
+            
+            // Script para as abas de programação
+            const tabBtns = document.querySelectorAll('.tab-btn');
+            
+            tabBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    // Remove active class from all buttons and content
+                    tabBtns.forEach(b => b.classList.remove('active'));
+                    document.querySelectorAll('.tab-content').forEach(content => content.classList.remove('active'));
+                    
+                    // Add active class to clicked button and corresponding content
+                    this.classList.add('active');
+                    document.getElementById(this.dataset.day).classList.add('active');
+                });
+            });
+
+            // NOVO SCRIPT PARA MUDAR O GRADIENTE DO HEADER A CADA SEGUNDO
+            const header = document.querySelector('header');
+            const primaryColor = getComputedStyle(document.documentElement).getPropertyValue('--primary').trim();
+            const secondaryColor = getComputedStyle(document.documentElement).getPropertyValue('--secondary').trim();
+
+            function getRandomInt(min, max) {
+                return Math.floor(Math.random() * (max - min + 1)) + min;
+            }
+
+            function updateHeaderGradient() {
+                // Gera um ângulo de gradiente aleatório entre 0 e 359 graus
+                const randomAngle = getRandomInt(0, 359);
+                
+                // Gera uma posição inicial e final aleatória para os "to" (por exemplo, 'to top left', 'to bottom right')
+                const directions = ['top', 'bottom', 'left', 'right'];
+                const randomDirection1 = directions[getRandomInt(0, directions.length - 1)];
+                const randomDirection2 = directions[getRandomInt(0, directions.length - 1)];
+                
+                let gradientType = 'linear-gradient';
+                let gradientValue;
+
+                // Alterna entre gradiente com ângulo e gradiente com direções (para mais variedade)
+                if (Math.random() > 0.5) {
+                    // Gradiente angular
+                    gradientValue = `${gradientType}(${randomAngle}deg, ${secondaryColor}, ${primaryColor})`;
+                } else {
+                    // Gradiente direcional
+                    gradientValue = `${gradientType}(to ${randomDirection1} ${randomDirection2}, ${secondaryColor}, ${primaryColor})`;
+                }
+
+                header.style.background = gradientValue;
+            }
+
+            // Define um intervalo para executar a função a cada 1000ms (1 segundo)
+            setInterval(updateHeaderGradient, 1000);
+            // FIM DO NOVO SCRIPT
+        });
+        // NOVO SCRIPT PARA FAZER O TÍTULO "Woodktoberfest" PISCAR EM CORES ALEATÓRIAS
+        const woodktoberfestTitle = document.querySelector('.hero-content h1');
+
+        function getRandomColor() {
+            const letters = '0123456789ABCDEF';
+            let color = '#';
+            for (let i = 0; i < 6; i++) {
+                color += letters[Math.floor(Math.random() * 16)];
+            }
+            return color;
+        }
+
+        function flashTitleColor() {
+            woodktoberfestTitle.style.color = getRandomColor();
+        }
+
+        // Define um intervalo para executar a função a cada 100ms (0.1 segundo) para um efeito frenético
+        setInterval(flashTitleColor, 100);
+        // FIM DO NOVO SCRIPT
+        // NOVO SCRIPT PARA FAZER OS BOTÕES PISCAREM NO HOVER
+            const allButtons = document.querySelectorAll('.btn, .carousel-btn, .tab-btn, .ticket-btn');
+
+            allButtons.forEach(button => {
+                let intervalId = null;
+                const originalTransition = getComputedStyle(button).transition;
+
+                button.addEventListener('mouseenter', function() {
+                    // Remove a transição para o efeito ser "frenético" e instantâneo
+                    button.style.transition = 'none'; 
+                    
+                    intervalId = setInterval(() => {
+                        // Muda a cor do TEXTO do botão
+                        button.style.color = getRandomColor();
+                    }, 100); // A cada 100ms
+                });
+
+                button.addEventListener('mouseleave', function() {
+                    // Para o intervalo quando o mouse sai
+                    if (intervalId) {
+                        clearInterval(intervalId);
+                        intervalId = null;
+                    }
+                    
+                    // Restaura os estilos originais do CSS
+                    button.style.color = ''; // Remove a cor inline, voltando para a cor do stylesheet
+                    button.style.transition = originalTransition; // Restaura a transição original
+                });
+            });
+            // FIM DO NOVO SCRIPT
+    </script>
+</body>
+</html>
